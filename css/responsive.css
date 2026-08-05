@@ -1,0 +1,332 @@
+/* ==========================================================================
+   Advanced Responsive Styles
+   ========================================================================== */
+
+/* Mobile Menu Styles */
+@media (max-width: 768px) {
+    :root {
+        --font-size-h1: 36px;
+        --font-size-h2: 32px;
+        --spacing-xl: 32px;
+        --spacing-xxl: 48px;
+        --spacing-xxxl: 64px;
+    }
+
+    .container {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .nav__menu {
+        position: fixed;
+        top: var(--header-height);
+        right: -100%;
+        width: 280px;
+        height: calc(100vh - var(--header-height));
+        background: var(--color-primary);
+        flex-direction: column;
+        padding: var(--spacing-lg);
+        gap: var(--spacing-md);
+        box-shadow: -4px 0 20px rgba(0, 0, 0, 0.1);
+        transition: right 0.3s ease;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    .nav__menu.active {
+        right: 0;
+    }
+
+    .nav__link {
+        width: 100%;
+        padding: var(--spacing-sm) 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        color: var(--color-secondary);
+    }
+
+    .nav__burger {
+        display: flex;
+    }
+
+    .btn--primary {
+        display: none;
+    }
+
+    .hero {
+        padding-top: calc(var(--header-height) + var(--spacing-xl));
+        padding-bottom: var(--spacing-xl);
+    }
+
+    .features__grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-lg);
+    }
+
+    .features__content {
+        padding-right: 0;
+    }
+
+    .features__image {
+        order: -1;
+    }
+
+    .features__img {
+        max-width: 100%;
+    }
+
+    .capture__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .capture__image img {
+        max-width: 100%;
+    }
+
+    .engagement__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .engagement__image img {
+        max-width: 100%;
+    }
+
+    .blog__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cta {
+        flex-direction: column;
+    }
+
+    .cta__preview img {
+        max-width: 100%;
+    }
+
+    .clients__logos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body.menu-open {
+        overflow: hidden;
+    }
+
+    /* Overlay when menu is open */
+    body.menu-open::before {
+        content: '';
+        position: fixed;
+        top: var(--header-height);
+        left: 0;
+        width: 100%;
+        height: calc(100vh - var(--header-height));
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        animation: fadeIn 0.3s ease;
+    }
+}
+
+/* Tablet Specific */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .features__content {
+        padding-right: var(--spacing-md);
+    }
+    
+    .dashboard-preview {
+        max-width: 900px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 430px) {
+    .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .nav__logo img {
+        height: 24px;
+    }
+
+    .hero__title {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .btn {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+
+    .hero__btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .dashboard-preview {
+        margin-top: 32px;
+    }
+
+    .dashboard-preview__image {
+        max-width: 100%;
+    }
+
+    .feature-cards {
+        gap: 16px;
+    }
+
+    .feature-card {
+        padding: 16px;
+    }
+
+    .feature-card__title {
+        font-size: 16px;
+    }
+
+    .feature-card__text {
+        font-size: 13px;
+    }
+
+    .features__title,
+    .capture__title,
+    .engagement__title {
+        font-size: 24px;
+        line-height: 1.3;
+    }
+
+    .capture__grid {
+        gap: 24px;
+    }
+
+    .capture__features {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .capture__card {
+        padding: 20px;
+    }
+
+    .capture__card--large {
+        grid-column: 1;
+    }
+
+    .engagement__grid {
+        gap: 24px;
+    }
+
+    .engagement__feature {
+        padding: 20px;
+    }
+
+    .feedback__card {
+        padding: 24px;
+        flex-direction: column;
+    }
+
+    .feedback__text {
+        font-size: 15px;
+    }
+
+    .teams__logos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+
+    .teams__logo {
+        max-width: 100px;
+    }
+
+    .blog__grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .blog__card {
+        padding: 16px;
+    }
+
+    .cta__content {
+        padding: 32px 24px;
+    }
+
+    .cta__title {
+        font-size: 28px;
+    }
+
+    .footer__main {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .footer__links {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .footer__tags {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 375px) {
+    .hero__title {
+        font-size: 24px;
+    }
+
+    .features__title,
+    .capture__title,
+    .engagement__title {
+        font-size: 22px;
+    }
+
+    .btn {
+        padding: 10px 16px;
+        font-size: 13px;
+    }
+}
+
+/* Large Desktop */
+@media (min-width: 1440px) {
+    :root {
+        --container-max-width: 1400px;
+        --font-size-h1: 64px;
+        --font-size-h2: 52px;
+    }
+    
+    .dashboard-preview {
+        max-width: 1200px;
+    }
+}
+
+/* Ultra Wide */
+@media (min-width: 1920px) {
+    :root {
+        --container-max-width: 1600px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .header,
+    .nav,
+    .btn,
+    .hero__bg-shapes {
+        display: none;
+    }
+    
+    body {
+        color: #000;
+        background: #fff;
+    }
+    
+    .hero {
+        background: #fff;
+        padding-top: var(--spacing-md);
+    }
+}

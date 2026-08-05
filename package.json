@@ -1,0 +1,24 @@
+{
+  "name": "spaatz-landing",
+  "version": "1.0.0",
+  "description": "Modern business analytics dashboard landing page",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "landing-page",
+    "business-analytics",
+    "dashboard",
+    "html",
+    "css",
+    "javascript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/spaatz-landing"
+  }
+}
